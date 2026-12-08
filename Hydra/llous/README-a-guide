@@ -1,0 +1,87 @@
+To run your Hydra visuals smoothly for the shoot, follow this step-by-step setup and cueing guide.
+
+---
+
+### Prerequisites
+
+* **MacBook Pro** (or laptop with an HDMI port / USB-C to HDMI adapter)
+* **Projector**
+* **HDMI Cable**
+* **Stable Wi-Fi connection**
+* **Secondary device** (phone or external speaker) with the audio track queued
+
+---
+
+### Hardware & Browser Setup
+
+1. **Connect the Projector:** 2 min.
+Plug the HDMI cable into the projector and connect the other end to your laptop (using an adapter if required). Ensure your Mac display settings are set to **Extended Display** rather than Mirroring.
+*Verification:* Your desktop wallpaper appears on the projector screen as a separate workspace.
+
+
+2. **Launch Hydra in Chrome:** 1 min.
+Open **Google Chrome** and navigate to the **Hydra** web editor (`hydra.ojack.xyz` or your supplied Hydra interface link).
+*Verification:* The Hydra live-coding interface loads with the code editor visible on your laptop screen.
+
+
+3. **Enable Microphone Access:** 1 min.
+When prompted by Chrome, click **Allow** to grant Hydra access to your laptop's built-in microphone for audio reactivity.
+*Verification:* A small microphone icon appears in the Chrome address bar indicating active input.
+
+
+4. **Load and Test the Visual Code:** 2 min.
+Clear any default text in the Hydra editor, paste the **supplied visual code** (HoneystreetPromoVisuals.js), and click the **Run** button (or press `Ctrl + Shift + Enter`).
+*Verification:* The custom visual renders behind the code on your laptop screen.
+
+
+---
+
+### Projector Output Configuration
+
+1. **Open the Breakout Window Menu:** 1 min.
+Click the **dropdown menu button** in the Hydra system controls (typically located in the top-right corner) and navigate to the **Breakout Window** section.
+*Verification:* The resolution options for the external output window are visible.
+
+
+2. **Select Full HD Resolution:** 1 min.
+Select the projector's native resolution from the dropdown list—this should be **FHD (1920 x 1080)**—to launch a clean, code-free output window.
+*Verification:* A separate browser window opens displaying only the visual canvas without any editor text.
+
+
+3. **Move Window to Projector Display:** 1 min.
+Drag the newly opened breakout window off your laptop screen and onto the extended projector display.
+*Verification:* The visual window is now visible on the projection surface.
+
+
+4. **Enter Full-Screen Mode:** 1 min.
+Click inside the breakout window on the projector screen and press **`Cmd + Ctrl + F`** (or click the green full-screen button in the top-left corner of the window). If the browser toolbar remains visible at the top, open Chrome's top menu bar and uncheck **View - Always Show Toolbar in Full Screen**.
+*Verification:* The visual fills the entire projector screen edge-to-edge with no browser bars or borders.
+
+
+5. **Verify Output Rendering:** 1 min.
+On your main laptop screen, click **Run** in the Hydra editor to confirm the breakout window updates properly.
+*Verification:* The visual on the projector screen refreshes and animates smoothly.
+
+
+---
+
+### Live Shoot & Audio Reactivity Cueing
+
+1. **Position the Audio Source:** Prerequisite.
+Place your phone speaker directly next to the MacBook Pro's built-in microphone array (located on the **top-left edge** of the speaker grille, near the `Esc` key).
+*Verification:* The phone is resting stably near the top-left corner without blocking the screen or keyboard.
+
+
+2. **Trigger Audio and Visuals Simultaneously:** Cue.
+Press **Play** on the song on your phone at the exact same moment you click **Run** in Hydra on your laptop.
+*Verification:* The visual restarts cleanly in sync with the intro of the track.
+
+
+3. **Hit the 29-Second Text Cue:** Timing.
+Let the track run without interruption. At the **29-second mark**—right as the kick drum enters—the text overlay will automatically flash onto the projection.
+*Verification:* The text flashes on screen simultaneously with the first kick drum beat.
+
+
+4. **Calibrate Visual Sensitivity:** As needed.
+Adjust the intensity of the audio-reactive movement by raising or lowering the **playback volume on your phone** (louder volume increases visual reactivity; lower volume softens it).
+*Verification:* The visuals pulse in time with the music without clipping or freezing.
