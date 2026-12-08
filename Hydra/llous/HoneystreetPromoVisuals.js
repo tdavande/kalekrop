@@ -53,7 +53,7 @@ const dancerNoWhite = src(s1)
   .repeat(6, 4);
 
 // Background visual routed to o1
-noise(ramp02,() => a.fft[0] * 2,() => a.fft[0] * 2)
+noise(ramp02,() => a.fft[0],() => a.fft[0])
   .color(1, 0.2, 0.1)
   .modulate(noise(2.5, 0.5), 5)
   .mask(src(s1).modulatePixelate(noise(5, 1)))
@@ -74,28 +74,43 @@ const beatMs = (60 / 133) * 1000;
 const dropDelayMs = 29000;
 
 function startFlashPassOnce() {
-  let step = 0;
-  const totalSteps = r2Images.length * 2 * 2; // show + hide per image = 12 steps
+  let imgIdx = 0;
+  let flashStep = 0;
+  const flashesPerImage = 4;
+  const stepsPerImage = flashesPerImage * 2; // 4 flashes = 8 show/hide steps
+  const lastImageHoldMs = 30000;
+
+  if (window._yescaHoldTimeout) clearTimeout(window._yescaHoldTimeout);
 
   window._yescaFlash = setInterval(() => {
-    if (step >= totalSteps) {
+    if (imgIdx >= r2Images.length) {
       clearInterval(window._yescaFlash);
-      showPng = 0;
-      visualStopped = true;
+      const lastUrl = r2Images[r2Images.length - 1];
+      loadImageToSource(lastUrl, () => {
+        if (!visualStopped) showPng = 1;
+      });
+      window._yescaHoldTimeout = setTimeout(() => {
+        showPng = 0;
+        visualStopped = true;
+      }, lastImageHoldMs);
       return;
     }
 
-    if (step % 2 === 0) {
-      const currentIdx = Math.floor(step / 2) % r2Images.length;
+    if (flashStep % 2 === 0) {
       showPng = 0;
-      loadImageToSource(r2Images[currentIdx], () => {
+      loadImageToSource(r2Images[imgIdx], () => {
         if (!visualStopped) showPng = 1;
       });
     } else {
       showPng = 0;
     }
 
-    step++;
+    flashStep++;
+
+    if (flashStep >= stepsPerImage) {
+      flashStep = 0;
+      imgIdx++;
+    }
   }, beatMs);
 }
 
